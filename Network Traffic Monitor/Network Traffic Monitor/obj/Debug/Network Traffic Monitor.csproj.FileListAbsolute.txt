@@ -1,0 +1,2 @@
+C:\Users\HP\source\repos\Network Traffic Monitor\Network Traffic Monitor\obj\Debug\Network Traffic Monitor.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Network Traffic Monitor\Network Traffic Monitor\obj\Debug\Network Traffic Monitor.csproj.CoreCompileInputs.cache
